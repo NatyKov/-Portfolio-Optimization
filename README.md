@@ -46,7 +46,7 @@ The experimental evaluation demonstrated the potential of Deep Reinforcement Lea
 
 ## Experimental Results
 
-[View the performance evaluation and results](results/)
+[View the performance evaluation and results](results/sharp_ratio.png)
 
 ## Disclaimer
 
