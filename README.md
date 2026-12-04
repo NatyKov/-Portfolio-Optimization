@@ -38,7 +38,7 @@ The experimental evaluation demonstrated the potential of Deep Reinforcement Lea
 
 ## Research Paper
 
-[Read the research paper](paper/research_paper.pdf)
+[Read the research paper](paper/Deep_RL_Algorithmic_Trading_Report.pdf)
 
 ## Implementation
 
