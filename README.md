@@ -42,7 +42,7 @@ The experimental evaluation demonstrated the potential of Deep Reinforcement Lea
 
 ## Implementation
 
-[View the notebooks](notebooks/)
+[View the notebooks](notebooks/RL_trading.ipynb)
 
 ## Experimental Results
 
